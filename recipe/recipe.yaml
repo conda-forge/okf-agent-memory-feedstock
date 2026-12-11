@@ -1,5 +1,5 @@
 context:
-  version: "0.9.1"
+  version: "0.9.2"
 
 package:
   name: okf-agent-memory
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/okf-memory/okf-agent-memory/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: b3eea8cb488164ac94fe745a22e909f9b8391e02cb5624168ff093a26100a063
+  sha256: 17eed26418422c96cbb64a3e4503b0dbd8b936edb74329bd3888ed5e53b2e016
 
 build:
   number: 0
